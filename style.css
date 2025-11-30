@@ -1,0 +1,197 @@
+/* 基本設定 */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #f5f5f5, #dfe9f3);
+
+    color: #333;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+/* ヘッダー */
+
+header {
+
+    background-color: #4CAF50;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 1em 0;
+
+}
+
+
+
+/* ボタン */
+
+button, select {
+
+    margin: 0.3em;
+
+    padding: 0.5em 1em;
+
+    font-size: 1em;
+
+    cursor: pointer;
+
+}
+
+
+
+.controls {
+
+    text-align: center;
+
+    margin: 1em 0;
+
+}
+
+
+
+/* メインボード */
+
+.board {
+
+    display: grid;
+
+    grid-template-columns: repeat(9, 60px);
+
+    grid-template-rows: repeat(9, 60px);
+
+    gap: 2px;
+
+    justify-content: center;
+
+    margin: 1em auto;
+
+}
+
+
+
+/* 1マス */
+
+.cell {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border: 1px solid #999;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    background-color: #fff;
+
+}
+
+
+
+/* 太い線（3x3の区切り） */
+
+.cell:nth-child(3n) {
+
+    border-right: 3px solid #000;
+
+}
+
+.cell:nth-child(9n+1) {
+
+    border-left: 3px solid #000;
+
+}
+
+.cell:nth-child(n+19):nth-child(-n+27),
+
+.cell:nth-child(n+46):nth-child(-n+54) {
+
+    border-bottom: 3px solid #000;
+
+}
+
+.cell:nth-child(-n+9) {
+
+    border-top: 3px solid #000;
+
+}
+
+
+
+/* 重複時の色 */
+
+.cell.row-duplicate {
+
+    background-color: #f44336; /* 赤 */
+
+}
+
+.cell.col-duplicate {
+
+    background-color: #ffb6c1; /* ピンク */
+
+}
+
+.cell.box-duplicate {
+
+    background-color: #ff9800; /* オレンジ */
+
+}
+
+
+
+/* 難易度セレクト */
+
+.difficulty {
+
+    text-align: center;
+
+    margin: 1em 0;
+
+}
+
+
+
+/* メモ用 */
+
+.memo {
+
+    font-size: 10px;
+
+    color: #555;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+.memo span {
+
+    width: 18px;
+
+    height: 18px;
+
+    text-align: center;
+
+    margin: 1px;
+
+}

@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>しょうゆナンプレエディター - Editor</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>しょうゆナンプレエディター</h1>
+
+    </header>
+
+
+
+    <main>
+
+        <section class="controls">
+
+            <button id="generate">ランダム配置</button>
+
+            <button id="check">重複チェック</button>
+
+            <button id="save">保存</button>
+
+            <label>
+
+                <input type="checkbox" id="candidatesToggle"> 候補表示
+
+            </label>
+
+        </section>
+
+
+
+        <section id="sudoku-board" class="board"></section>
+
+
+
+        <section class="difficulty">
+
+            <label>論理的最大難易度:
+
+                <select id="maxDifficulty">
+
+                    <option value="1">★1 Easy</option>
+
+                    <option value="2">★2 Normal</option>
+
+                    <option value="3">★3 Hard</option>
+
+                    <option value="4">★4 Expert</option>
+
+                    <option value="5">★5 Master</option>
+
+                    <option value="6">★6 APPEND</option>
+
+                </select>
+
+            </label>
+
+        </section>
+
+    </main>
+
+
+
+    <script src="js/main.js"></script>
+
+    <script src="js/settings.js"></script>
+
+</body>
+
+</html>
+
